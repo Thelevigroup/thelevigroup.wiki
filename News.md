@@ -1,1 +1,0 @@
-Exploring The Fort Collins Real Estate Market Prices
